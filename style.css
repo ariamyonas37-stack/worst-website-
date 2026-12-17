@@ -1,0 +1,80 @@
+
+/* General design */
+body {
+    font-family: Arial;
+    text-align: center;
+    margin: 20px;
+}
+
+/* Different background colors */
+.home {
+    background-color: lightpink;
+}
+
+.page-two {
+    background-color: lightblue;
+}
+
+.page-three {
+    background-color: lightyellow;
+}
+
+/* Headings */
+h1 {
+    color: purple;
+    background-color: white;
+    padding: 20px;
+    border: 3px solid black;
+}
+
+/* Navigation links */
+.navigation {
+    background-color: white;
+    padding: 15px;
+    margin: 20px;
+    border: 2px solid black;
+}
+
+.navigation a {
+    display: inline-block;
+    color: blue;
+    margin: 10px;
+    padding: 10px;
+    background-color: lightgray;
+}
+
+/* Paragraphs */
+p {
+    background-color: white;
+    padding: 15px;
+    margin: 20px;
+    font-size: 18px;
+}
+
+/* Pictures */
+.gallery {
+    background-color: white;
+    padding: 15px;
+    margin: 20px;
+    border: 3px solid black;
+    position: relative;
+}
+
+.gallery img {
+    width: 200px;
+    height: 150px;
+    border: 3px solid purple;
+    margin: 10px;
+}
+
+/* Hover effect */
+a:hover {
+    background-color: yellow;
+    color: red;
+}
+
+/* Positioning */
+h2 {
+    position: relative;
+    left: 5px;
+}
